@@ -891,6 +891,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0864-shortest-path-to-get-all-keys](https://github.com/prince728/DSA-PRACTICE/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0868-binary-gap](https://github.com/prince728/DSA-PRACTICE/tree/master/0868-binary-gap) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/prince728/DSA-PRACTICE/tree/master/1018-binary-prefix-divisible-by-5) |
+| [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/prince728/DSA-PRACTICE/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/prince728/DSA-PRACTICE/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 ## Recursion
 |  |
