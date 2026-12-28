@@ -850,6 +850,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0780-reaching-points](https://github.com/prince728/DSA-PRACTICE/tree/master/0780-reaching-points) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/prince728/DSA-PRACTICE/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [0812-largest-triangle-area](https://github.com/prince728/DSA-PRACTICE/tree/master/0812-largest-triangle-area) |
+| [0829-consecutive-numbers-sum](https://github.com/prince728/DSA-PRACTICE/tree/master/0829-consecutive-numbers-sum) |
 | [0891-sum-of-subsequence-widths](https://github.com/prince728/DSA-PRACTICE/tree/master/0891-sum-of-subsequence-widths) |
 | [0908-smallest-range-i](https://github.com/prince728/DSA-PRACTICE/tree/master/0908-smallest-range-i) |
 | [0927-three-equal-parts](https://github.com/prince728/DSA-PRACTICE/tree/master/0927-three-equal-parts) |
@@ -876,6 +877,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/prince728/DSA-PRACTICE/tree/master/0204-count-primes) |
+| [0829-consecutive-numbers-sum](https://github.com/prince728/DSA-PRACTICE/tree/master/0829-consecutive-numbers-sum) |
 ## Number Theory
 |  |
 | ------- |
