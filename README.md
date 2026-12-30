@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/0542-01-matrix) |
 | [0554-brick-wall](https://github.com/prince728/DSA-PRACTICE/tree/master/0554-brick-wall) |
 | [0565-array-nesting](https://github.com/prince728/DSA-PRACTICE/tree/master/0565-array-nesting) |
+| [0566-reshape-the-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/0566-reshape-the-matrix) |
 | [0575-distribute-candies](https://github.com/prince728/DSA-PRACTICE/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/prince728/DSA-PRACTICE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/prince728/DSA-PRACTICE/tree/master/0643-maximum-average-subarray-i) |
@@ -975,6 +976,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/prince728/DSA-PRACTICE/tree/master/0463-island-perimeter) |
 | [0498-diagonal-traverse](https://github.com/prince728/DSA-PRACTICE/tree/master/0498-diagonal-traverse) |
 | [0542-01-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/0542-01-matrix) |
+| [0566-reshape-the-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/0566-reshape-the-matrix) |
 | [0695-max-area-of-island](https://github.com/prince728/DSA-PRACTICE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/prince728/DSA-PRACTICE/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/0766-toeplitz-matrix) |
@@ -1016,6 +1018,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/prince728/DSA-PRACTICE/tree/master/0059-spiral-matrix-ii) |
 | [0412-fizz-buzz](https://github.com/prince728/DSA-PRACTICE/tree/master/0412-fizz-buzz) |
 | [0498-diagonal-traverse](https://github.com/prince728/DSA-PRACTICE/tree/master/0498-diagonal-traverse) |
+| [0566-reshape-the-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/prince728/DSA-PRACTICE/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/0867-transpose-matrix) |
 | [0946-validate-stack-sequences](https://github.com/prince728/DSA-PRACTICE/tree/master/0946-validate-stack-sequences) |
