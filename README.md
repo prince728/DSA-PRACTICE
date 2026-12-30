@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1572-matrix-diagonal-sum](https://github.com/prince728/DSA-PRACTICE/tree/master/1572-matrix-diagonal-sum) |
 | [1631-path-with-minimum-effort](https://github.com/prince728/DSA-PRACTICE/tree/master/1631-path-with-minimum-effort) |
 | [1748-sum-of-unique-elements](https://github.com/prince728/DSA-PRACTICE/tree/master/1748-sum-of-unique-elements) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/prince728/DSA-PRACTICE/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2050-parallel-courses-iii](https://github.com/prince728/DSA-PRACTICE/tree/master/2050-parallel-courses-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prince728/DSA-PRACTICE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2295-replace-elements-in-an-array](https://github.com/prince728/DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
@@ -990,6 +991,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/prince728/DSA-PRACTICE/tree/master/1572-matrix-diagonal-sum) |
 | [1631-path-with-minimum-effort](https://github.com/prince728/DSA-PRACTICE/tree/master/1631-path-with-minimum-effort) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/prince728/DSA-PRACTICE/tree/master/2022-convert-1d-array-into-2d-array) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/prince728/DSA-PRACTICE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Greedy
 |  |
@@ -1024,6 +1026,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1324-print-words-vertically](https://github.com/prince728/DSA-PRACTICE/tree/master/1324-print-words-vertically) |
 | [1389-create-target-array-in-the-given-order](https://github.com/prince728/DSA-PRACTICE/tree/master/1389-create-target-array-in-the-given-order) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/prince728/DSA-PRACTICE/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/prince728/DSA-PRACTICE/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prince728/DSA-PRACTICE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/prince728/DSA-PRACTICE/tree/master/2295-replace-elements-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/prince728/DSA-PRACTICE/tree/master/2390-removing-stars-from-a-string) |
