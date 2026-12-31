@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1109-corporate-flight-bookings](https://github.com/prince728/DSA-PRACTICE/tree/master/1109-corporate-flight-bookings) |
 | [1110-delete-nodes-and-return-forest](https://github.com/prince728/DSA-PRACTICE/tree/master/1110-delete-nodes-and-return-forest) |
 | [1124-longest-well-performing-interval](https://github.com/prince728/DSA-PRACTICE/tree/master/1124-longest-well-performing-interval) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/prince728/DSA-PRACTICE/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/prince728/DSA-PRACTICE/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/prince728/DSA-PRACTICE/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
 | [1184-distance-between-bus-stops](https://github.com/prince728/DSA-PRACTICE/tree/master/1184-distance-between-bus-stops) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1110-delete-nodes-and-return-forest](https://github.com/prince728/DSA-PRACTICE/tree/master/1110-delete-nodes-and-return-forest) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/prince728/DSA-PRACTICE/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1124-longest-well-performing-interval](https://github.com/prince728/DSA-PRACTICE/tree/master/1124-longest-well-performing-interval) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/prince728/DSA-PRACTICE/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1138-alphabet-board-path](https://github.com/prince728/DSA-PRACTICE/tree/master/1138-alphabet-board-path) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/prince728/DSA-PRACTICE/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/prince728/DSA-PRACTICE/tree/master/1170-compare-strings-by-frequency-of-the-smallest-character) |
@@ -1078,6 +1080,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0884-uncommon-words-from-two-sentences](https://github.com/prince728/DSA-PRACTICE/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/prince728/DSA-PRACTICE/tree/master/1010-pairs-of-songs-with-total-durations-divisible-by-60) |
 | [1051-height-checker](https://github.com/prince728/DSA-PRACTICE/tree/master/1051-height-checker) |
+| [1128-number-of-equivalent-domino-pairs](https://github.com/prince728/DSA-PRACTICE/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/prince728/DSA-PRACTICE/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/prince728/DSA-PRACTICE/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/prince728/DSA-PRACTICE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
