@@ -895,6 +895,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/prince728/DSA-PRACTICE/tree/master/0204-count-primes) |
 | [0829-consecutive-numbers-sum](https://github.com/prince728/DSA-PRACTICE/tree/master/0829-consecutive-numbers-sum) |
+| [1291-sequential-digits](https://github.com/prince728/DSA-PRACTICE/tree/master/1291-sequential-digits) |
 ## Number Theory
 |  |
 | ------- |
