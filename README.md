@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0957-prison-cells-after-n-days](https://github.com/prince728/DSA-PRACTICE/tree/master/0957-prison-cells-after-n-days) |
 | [0977-squares-of-a-sorted-array](https://github.com/prince728/DSA-PRACTICE/tree/master/0977-squares-of-a-sorted-array) |
 | [0982-triples-with-bitwise-and-equal-to-zero](https://github.com/prince728/DSA-PRACTICE/tree/master/0982-triples-with-bitwise-and-equal-to-zero) |
+| [0985-sum-of-even-numbers-after-queries](https://github.com/prince728/DSA-PRACTICE/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [0989-add-to-array-form-of-integer](https://github.com/prince728/DSA-PRACTICE/tree/master/0989-add-to-array-form-of-integer) |
 | [0994-rotting-oranges](https://github.com/prince728/DSA-PRACTICE/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/prince728/DSA-PRACTICE/tree/master/0997-find-the-town-judge) |
@@ -1049,6 +1050,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/prince728/DSA-PRACTICE/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/0867-transpose-matrix) |
 | [0946-validate-stack-sequences](https://github.com/prince728/DSA-PRACTICE/tree/master/0946-validate-stack-sequences) |
+| [0985-sum-of-even-numbers-after-queries](https://github.com/prince728/DSA-PRACTICE/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [0999-available-captures-for-rook](https://github.com/prince728/DSA-PRACTICE/tree/master/0999-available-captures-for-rook) |
 | [1103-distribute-candies-to-people](https://github.com/prince728/DSA-PRACTICE/tree/master/1103-distribute-candies-to-people) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/prince728/DSA-PRACTICE/tree/master/1252-cells-with-odd-values-in-a-matrix) |
